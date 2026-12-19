@@ -70,7 +70,8 @@ class INDICO extends JICT_OBJ {
 			$user =[
 				'full_name' =>'public',
 				'email' =>'public',
-				'public' =>true
+				'public' =>true,
+				'roles' =>[]
 				];
 
 			return $user;
